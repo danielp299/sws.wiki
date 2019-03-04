@@ -1,3 +1,3 @@
 Errores
 
-**ERROR 7** No existe Gimnacio
+**ERROR 7** No existe Gimnasio
