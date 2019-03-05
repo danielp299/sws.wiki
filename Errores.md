@@ -1,5 +1,6 @@
 Errores
 
+* **ERROR 1** No hay ninguna victima
 * **ERROR 3** No existe la mascota + id mascota 
 * **ERROR 4** No encuentra la mascota A en simulación de pelea
 * **ERROR 5** No encuentra la mascota B en simulación de pelea
